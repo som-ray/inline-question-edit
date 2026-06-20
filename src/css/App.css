@@ -1,0 +1,227 @@
+.question {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  font-family: sans-serif;
+  color: #333;
+}
+
+/* ============================
+   Common
+============================ */
+
+.question__header,
+.question__section {
+  margin-bottom: 32px;
+}
+
+.question__heading {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+
+.question__text {
+  margin: 0;
+  font-size: 16px;
+  color: #666;
+}
+
+.question__section-title {
+  margin: 0 0 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ececec;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ============================
+   Answer Options
+============================ */
+
+.question__options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.question__option {
+  padding: 8px 16px;
+  border: 1px solid #d8d8d8;
+  border-radius: 20px;
+  background: #fafafa;
+  font-size: 14px;
+}
+
+/* ============================
+   Respondent
+============================ */
+
+.question__respondent {
+  margin-top: 24px;
+  margin-left: 10px;
+  padding-left: 28px;
+  border-left: 3px solid #d0d7de;
+}
+
+.question__respondent-title {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+  position: relative;
+}
+
+.question__respondent-title::before {
+  content: "";
+  position: absolute;
+  left: -31px;
+  top: 11px;
+  width: 14px;
+  border-top: 2px solid #d0d7de;
+}
+
+/* ============================
+   Statuses
+============================ */
+
+.question__statuses {
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 2px dashed #d8d8d8;
+}
+
+.question__statuses-title {
+  margin-bottom: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* ============================
+   Status
+============================ */
+
+.question__status {
+  margin-bottom: 24px;
+  margin-left: 18px;
+  padding-left: 20px;
+  border-left: 2px dotted #d8d8d8;
+}
+
+.question__status:last-child {
+  margin-bottom: 0;
+}
+
+.question__status-title {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  position: relative;
+}
+
+.question__status-title::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 10px;
+  width: 12px;
+  border-top: 2px dotted #d8d8d8;
+}
+
+/* ============================
+   Fields
+============================ */
+
+.question__fields {
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 2px solid #ececec;
+}
+
+.question__fields-title {
+  margin-bottom: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+.question__field {
+  margin-bottom: 22px;
+  margin-left: 18px;
+  padding-left: 20px;
+  border-left: 2px dashed #ececec;
+}
+
+.question__field:last-child {
+  margin-bottom: 0;
+}
+
+.question__field-title {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+  position: relative;
+}
+
+.question__field-title::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 9px;
+  width: 12px;
+  border-top: 2px dashed #ececec;
+}
+
+/* ============================
+   Mapping
+============================ */
+
+.question__mapping {
+  margin-left: 20px;
+  border: 1px solid #ececec;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  max-width: 340px;
+}
+
+.question__mapping-title {
+  padding: 10px 14px;
+  background: #f7f7f7;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #ececec;
+}
+
+.question__mapping-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.question__mapping-row:last-child {
+  border-bottom: none;
+}
+
+.question__mapping-option {
+  color: #555;
+}
+
+.question__mapping-value {
+  font-weight: 600;
+  color: #222;
+}
+
+/*  */
+.question__respondent-header,
+.question__field-header,
+.question__status-header {
+  display: flex;
+  align-items: center;
+}
