@@ -1,12 +1,29 @@
-import "./css/App.css";
+import { useEffect, useState } from "react";
 
-import { DATA } from "./components/Constant";
-import Question from "./components/Question/Question";
+import { DATA } from "./data/Constant"
+import Question from "./components/Question";
+
 
 export default function App() {
-  return (
-    <div className="app">
-      <Question initialQuestion={DATA[2]} />
-    </div>
-  );
+    const [data, setData] = useState([])
+
+    function fetchData() {
+        // later will fetch from API
+        setData(DATA)
+    }
+
+    useEffect(() => {
+        fetchData()
+    })
+
+    return (
+        <div className="app">
+            {data.map((q) =>
+                <Question
+                    question={q}
+                    key={q.id}
+                />)}
+        </div>
+    );
 }
+
